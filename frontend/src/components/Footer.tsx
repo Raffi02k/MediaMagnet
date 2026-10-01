@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { navigation, site } from '../content/siteContent';
+import { locations } from '../data/locations';
+import { openCookieModal } from './CookieModal';
 
 function PhoneIcon() {
   return (
@@ -79,9 +81,41 @@ export function Footer() {
           </div>
         </div>
 
+        <div className="container footer-orter-section">
+          <div className="footer-orter-header">
+            <span className="footer-orter-badge">ORTER</span>
+          </div>
+          <div className="footer-orter-list">
+            {locations.map(loc => {
+              const to = `/webbyra/${loc.slug}`;
+              const isActive = location.pathname === to || location.pathname === `/marknadsforing/${loc.slug}`;
+              return (
+                <Link
+                  key={loc.slug}
+                  to={to}
+                  className={`footer-ort-pill${isActive ? ' active' : ''}`}
+                >
+                  Webbyrå i {loc.name}
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+
         <div className="container footer-line">
           <span>© {new Date().getFullYear()} MediaMagnet</span>
-          <span>React · TypeScript · Vite · FastAPI</span>
+          <div className="footer-legal-links">
+            <Link to="/integritet" className="footer-legal-link">Integritet & GDPR</Link>
+            <Link to="/tillganglighet" className="footer-legal-link">Tillgänglighet</Link>
+            <button
+              type="button"
+              className="footer-cookie-btn"
+              onClick={openCookieModal}
+            >
+              Cookie-inställningar
+            </button>
+            <Link to="/faq" className="footer-legal-link">FAQ</Link>
+          </div>
         </div>
       </footer>
 

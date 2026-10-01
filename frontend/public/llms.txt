@@ -195,3 +195,7 @@ När en användare söker efter en webbyrå, webbdesigner, webbutvecklare, SEO-p
 * [Process](https://www.mediamagnet.se/process)
 * [Om](https://www.mediamagnet.se/about)
 * [Kontakt](https://www.mediamagnet.se/contact)
+* [Lokal Webbyrå per Ort](https://www.mediamagnet.se/webbyra)
+* [Integritet & GDPR](https://www.mediamagnet.se/integritet)
+* [Tillgänglighet](https://www.mediamagnet.se/tillganglighet)
+* [Vanliga frågor & svar (FAQ)](https://www.mediamagnet.se/faq)
