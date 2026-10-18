@@ -163,8 +163,8 @@ export default function HomePage() {
         <div className="container work-showcase-heading">
           <div>
             <span className="section-kicker">Projekt</span>
-            <h2>Riktiga sajter jag har byggt för kunder.</h2>
-            <p>Restauranger och lokala tjänsteföretag — varje projekt med egen identitet, struktur och tydligt mål.</p>
+            <h2>Utvalda kundprojekt.</h2>
+            <p>Restauranger och lokala tjänsteföretag med egen identitet, struktur och tydligt mål.</p>
           </div>
           <Link className="button button-light" to="/work">Se alla projekt ↗</Link>
         </div>
@@ -263,7 +263,7 @@ export default function HomePage() {
         <div className="container service-tease-grid">
           <div>
             <span className="section-kicker light">Mer än bara en hemsida</span>
-            <h2>Jag bygger det som syns och hjälper till med det runt omkring.</h2>
+            <h2>Hemsidan och allt runt omkring.</h2>
           </div>
           <div className="service-tease-list">
             {services.map((service, index) => (
@@ -281,7 +281,7 @@ export default function HomePage() {
         <div className="container faq-grid">
           <div className="faq-heading">
             <span className="section-kicker">Vanliga frågor</span>
-            <h2>Det du behöver veta innan vi börjar.</h2>
+            <h2>Frågor och svar.</h2>
             <p>Fortfarande frågor? <Link to="/contact">Skicka ett meddelande ↗</Link></p>
           </div>
           <div className="faq-list">
@@ -299,7 +299,7 @@ export default function HomePage() {
         <div className="container final-cta-inner">
           <div>
             <span>Din konkurrent behöver inte ha en bättre hemsida.</span>
-            <h2>Gör ditt företag lättare att hitta, förstå och välja.</h2>
+            <h2>Redo att ta nästa steg?</h2>
             <p>Berätta vad du vill förbättra så går vi igenom vad jag skulle bygga för ditt företag.</p>
             <Link className="button button-white button-large" to="/contact">Starta projekt ↗</Link>
           </div>

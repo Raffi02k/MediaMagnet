@@ -39,7 +39,7 @@ export default function WorkPage() {
         <div className="container">
           <div className="rabbit-section-heading">
             <span className="section-kicker">Digital signage</span>
-            <h2>Visuella menyboards för kunder i restaurangmiljö.</h2>
+            <h2>Digitala menyboards i restaurangmiljö.</h2>
             <p>Utöver hemsidor kan jag skapa skärmmenyer som fortsätter samma visuella identitet inne i lokalen.</p>
           </div>
           <div className="menu-gallery">

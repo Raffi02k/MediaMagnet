@@ -87,7 +87,7 @@ export default function ServiceDetailPage() {
           <div className="container review-usage-preview-shell">
             <div className="rabbit-section-heading review-usage-heading review-usage-heading-compact">
               <span className="section-kicker">Visuellt exempel</span>
-              <h2>Så här kan reviews se ut inne i en hemsida.</h2>
+              <h2>Så kan reviews se ut på hemsidan.</h2>
               <p>En kort preview av samma typ av review-sektion som kan lyfta förtroende direkt på sidan.</p>
             </div>
 
@@ -168,7 +168,7 @@ export default function ServiceDetailPage() {
         <div className="container service-links-grid">
           <div className="rabbit-section-heading">
             <span className="section-kicker">Bra ihop med</span>
-            <h2>Vanliga nästa steg efter {service.navLabel.toLowerCase()}.</h2>
+            <h2>Bra komplement till {service.navLabel.toLowerCase()}.</h2>
           </div>
           <div className="service-links-list related-service-links">
             {relatedServices.map(item => (
@@ -188,7 +188,7 @@ export default function ServiceDetailPage() {
         <div className="container service-links-grid">
           <div className="rabbit-section-heading">
             <span className="section-kicker">Alla tjänster</span>
-            <h2>Fler sidor som stärker samma digitala grund.</h2>
+            <h2>Utforska fler tjänster.</h2>
           </div>
           <div className="service-links-list">
             {otherServices.map(item => (

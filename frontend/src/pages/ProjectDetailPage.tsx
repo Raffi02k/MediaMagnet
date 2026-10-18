@@ -172,7 +172,7 @@ export default function ProjectDetailPage() {
           <div className="container">
             <div className="rabbit-section-heading">
               <span className="section-kicker light">Före → efter</span>
-              <h2>En tydlig transformation från äldre till ny digital upplevelse.</h2>
+              <h2>Före och efter.</h2>
               <p>Dra reglaget för att jämföra en bild av den gamla hemsidan med en live-förhandsvisning av den nya.</p>
             </div>
             <VaxjoCompare />
@@ -192,7 +192,7 @@ export default function ProjectDetailPage() {
           <div className="container">
             <div className="rabbit-section-heading">
               <span className="section-kicker">Samma varumärke inne i lokalen</span>
-              <h2>Digitala menyboards som fortsätter den visuella känslan.</h2>
+              <h2>Digitala menyboards i samma identitet.</h2>
             </div>
             <div className="case-menu-grid">
               {project.slug === 'birria-seoul' ? (

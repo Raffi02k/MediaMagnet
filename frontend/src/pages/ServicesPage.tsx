@@ -28,7 +28,7 @@ export default function ServicesPage() {
         <div className="container problem-grid">
           <div className="rabbit-section-heading sticky-heading">
             <span className="section-kicker">Problemet</span>
-            <h2>En svag hemsida kan kosta förtroende innan kunden ens ringer.</h2>
+            <h2>En svag hemsida kostar förtroende.</h2>
           </div>
           <div className="problem-list">
             {problems.map((problem, index) => (
@@ -45,7 +45,7 @@ export default function ServicesPage() {
         <div className="container">
           <div className="rabbit-section-heading">
             <span className="section-kicker light">MediaMagnet-lösningen</span>
-            <h2>Jag bygger. Jag förbättrar. Du kan fokusera på företaget.</h2>
+            <h2>Jag bygger och driftar, du driver företaget.</h2>
             <p>Du kan börja med en ny hemsida och sedan bygga vidare när behovet finns.</p>
           </div>
           <div className="services-grid-new">
@@ -66,7 +66,7 @@ export default function ServicesPage() {
         <div className="container screen-service-grid">
           <div>
             <span className="section-kicker">Digitala skärmar</span>
-            <h2>För restaurang och butik kan designen fortsätta inne i lokalen.</h2>
+            <h2>Design som fortsätter inne i lokalen.</h2>
             <p>Jag tar även fram visuella menyboards i 16:9-format som kan användas på TV-skärmar för att visa rätter, priser, kampanjer och beställningsinformation.</p>
             <Link className="button button-dark" to="/work">Se exempel ↗</Link>
           </div>

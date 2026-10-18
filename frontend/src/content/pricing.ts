@@ -48,7 +48,7 @@ export const pricingPlans = [
   {
     id: 'deluxe', name: 'Deluxe', label: '06 / Hela lösningen',
     price: '20 000', period: 'engångskostnad', inclusive: '25 000 kr inkl. moms',
-    description: 'Vårt kompletta webbpaket – från skräddarsydd design och avancerade funktioner till lansering och hjälp under första året.',
+    description: 'Vårt kompletta webbpaket med skräddarsydd design, avancerade funktioner, lansering och hjälp under första året.',
     features: ['Allt i CMS / Admin Dashboard', 'Skräddarsydd design och sidstruktur', 'Kundinloggning och användarhantering', 'Integrationer enligt överenskommen omfattning', 'Fördjupad SEO och innehållsstruktur', 'Genomgång av administrationen', 'Första årets hosting och årsservice'],
     note: 'Allt i webbprojektets överenskomna omfattning ingår. Årsservice omfattar 30 min arbete/mån i 12 månader. Fortsatt service väljs separat.',
     cta: 'Välj Deluxe', service: 'Ny hemsida'

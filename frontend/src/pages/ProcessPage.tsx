@@ -331,7 +331,7 @@ export default function ProcessPage() {
             </p>
             <div className="page-hero-points">
               <span>Ca 2–3 veckors turnaround</span>
-              <span>100% skräddarsytt – inga mallar</span>
+              <span>100% skräddarsytt utan mallar</span>
               <span>Direktkontakt med mig (Raffi)</span>
             </div>
             <div className="hero-buttons">
@@ -347,7 +347,7 @@ export default function ProcessPage() {
         <div className="container">
           <div className="rabbit-section-heading">
             <span className="section-kicker">Interaktiv Pipeline</span>
-            <h2>Så byggs din nya sajt, steg för steg.</h2>
+            <h2>Så byggs din sajt.</h2>
             <p>
               Klicka på stegen nedan för att se hur informationsarkitektur, design, kod och Google-koppling hänger ihop.
             </p>
@@ -433,7 +433,7 @@ export default function ProcessPage() {
         <div className="container">
           <div className="rabbit-section-heading">
             <span className="section-kicker light">Enkelt Samarbete</span>
-            <h2>Inga onödiga möten. Bara rakt och effektivt.</h2>
+            <h2>Enkelt och effektivt.</h2>
             <p>
               Du driver ett företag och har inte tid för utdragna processer eller 20 olika projektledare. Så här ser vårt samarbete ut:
             </p>
@@ -475,9 +475,9 @@ export default function ProcessPage() {
         <div className="container">
           <div className="rabbit-section-heading">
             <span className="section-kicker">MediaMagnet-löftet</span>
-            <h2>Varför kunder väljer att bygga med mig.</h2>
+            <h2>Varför MediaMagnet?</h2>
             <p>
-              Det handlar inte bara om att få en snygg fasad – det handlar om trygghet, kvalitet och resultat.
+              Det handlar inte bara om en snygg fasad, utan om trygghet och resultat.
             </p>
           </div>
 
@@ -497,7 +497,7 @@ export default function ProcessPage() {
       <section className="section process-cta-section">
         <div className="container process-cta-shell">
           <span className="section-kicker light">Redo att starta?</span>
-          <h2>Låt oss bygga något som gör skillnad för ditt företag.</h2>
+          <h2>Redo att starta ditt projekt?</h2>
           <p>
             Berätta vad du behöver så tar jag fram ett konkret förslag på upplägg och tidsplan.
           </p>

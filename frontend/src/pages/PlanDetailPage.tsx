@@ -17,7 +17,7 @@ export default function PlanDetailPage() {
 
   return (
     <>
-      <PageMeta title={`${plan.name} – ${plan.price} kr`} description={`${plan.description} ${plan.price} kr ${plan.period}, exkl. moms. Läs om innehåll, arbetsprocess och hur du kommer igång.`} />
+      <PageMeta title={`${plan.name} | ${plan.price} kr`} description={`${plan.description} ${plan.price} kr ${plan.period}, exkl. moms. Läs om innehåll, arbetsprocess och hur du kommer igång.`} />
       <section className="pricing-hero plan-hero">
         <div className="container">
           <nav className="plan-breadcrumb" aria-label="Brödsmulor"><Link to="/pricing">Priser & paket</Link><span aria-hidden="true">/</span><span aria-current="page">{plan.name}</span></nav>

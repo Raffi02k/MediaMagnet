@@ -57,7 +57,7 @@ export const planDetails: Record<string, PlanDetails> = {
       { title: 'Hosting under 12 månader', text: 'Hemsidans hosting ingår under serviceperioden. Vid start går vi igenom den tekniska lösningen, vilken åtkomst som behövs och när perioden ska börja.' },
       { title: 'Kontroll, uppdateringar och support', text: 'Teknisk funktionskontroll, nödvändiga uppdateringar och e-postsupport ingår inom totalt upp till 30 minuter manuellt arbete varje månad.' },
       { title: 'Aktuellt innehåll och mindre SEO-ändringar', text: 'Du kan exempelvis få hjälp med ändrade öppettider, en ny bild eller en justerad sidbeskrivning. Ändringar och övrigt servicearbete delar på samma månatliga tid.' },
-      { title: 'Ett lägre årspris', text: '2 000 kr för 12 månader motsvarar cirka 167 kr per månad exklusive moms. Tolv betalningar à 300 kr blir 3 600 kr – du sparar därför 1 600 kr exklusive moms.' }
+      { title: 'Ett lägre årspris', text: '2 000 kr för 12 månader motsvarar cirka 167 kr per månad exklusive moms. Tolv betalningar à 300 kr blir 3 600 kr, så du sparar 1 600 kr exklusive moms.' }
     ],
     steps: [
       { title: 'Vi bestämmer start och upplägg', text: 'Vi går igenom hemsidan och bekräftar serviceperiod, åtkomst och avtalsvillkor i offerten. Fakturering sker för 12 månader.' },
@@ -115,7 +115,7 @@ export const planDetails: Record<string, PlanDetails> = {
   },
   deluxe: {
     intro: 'Ett samlat webbprojekt med design, innehållsstruktur, systemfunktioner och hjälp efter lansering. Deluxe tar lösningen från idé till en hemsida som både kunder och administratörer kan använda.',
-    audience: 'Passar dig som behöver en mer komplett lösning med egen design, kundinloggning och kopplingar till andra system – med första årets hosting och service samlat i paketet.',
+    audience: 'Passar dig som behöver en mer komplett lösning med egen design, kundinloggning och kopplingar till andra system, med första årets hosting och service samlat i paketet.',
     included: [
       { title: 'Hemsida, bokningar och administration', text: 'Allt i CMS / Admin Dashboard ingår: grunden från Hemsida och Avancerad samt CMS eller anpassad adminpanel. Funktionerna planeras som en sammanhängande lösning.' },
       { title: 'Skräddarsydd design och fördjupad SEO', text: 'Design och sidstruktur anpassas till företagets mål. Vi arbetar med innehållets struktur och sökbarhet så att tjänster och viktig information blir tydligt presenterade.' },

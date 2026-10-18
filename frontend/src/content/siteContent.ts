@@ -137,7 +137,7 @@ export const services = [
       'Utveckling med snabb, responsiv frontend',
       'CTA-flöden för samtal, formulär eller offert'
     ],
-    whyTitle: 'När en hemsida känns gammal smittar det av sig på hela företaget.',
+    whyTitle: 'Första intrycket avgör valet.',
     whyText: 'Många lokala företag gör ett bra jobb i verkligheten men tappar förtroende online för att sidan känns rörig, långsam eller otydlig. En ny webbplats hjälper dig presentera kvaliteten du redan har.',
     faq: [
       'Passar både ny hemsida och redesign av befintlig sajt.',
@@ -145,7 +145,7 @@ export const services = [
       'Byggs för att vara lätt att fortsätta förbättra över tid.'
     ],
     relatedServices: ['google', 'reviews'],
-    showcaseTitle: 'Exempel på hemsidor och redesigns i den här typen av upplägg.',
+    showcaseTitle: 'Exempel på hemsidor och redesigns.',
     showcaseText: 'Sajter med tydligare struktur, starkare första intryck och bättre väg till kontakt eller offert.',
     showcaseEntries: [
       { kind: 'project', slug: 'al-nahrayn-fisk' },
@@ -175,7 +175,7 @@ export const services = [
       'Hjälp med Google Företagsprofil och Search Console',
       'Förslag på tjänstesidor och innehåll som matchar vad kunder söker'
     ],
-    whyTitle: 'Det räcker inte att finnas online om ingen hittar rätt väg in.',
+    whyTitle: 'Det räcker inte att bara finnas online.',
     whyText: 'När struktur, metadata och lokal relevans saknas blir det svårare för Google att förstå vad företaget erbjuder och var ni arbetar. Det gör att ni tappar sökningar ni egentligen borde kunna vinna.',
     faq: [
       'Fokus ligger på praktisk lokal SEO, inte fluffiga rapporter.',
@@ -183,7 +183,7 @@ export const services = [
       'Kan göras som grundpaket eller löpande förbättringsarbete.'
     ],
     relatedServices: ['webb', 'reviews'],
-    showcaseTitle: 'Projekt där struktur och SEO-grund gör stor skillnad.',
+    showcaseTitle: 'Projekt med fokus på lokal SEO.',
     showcaseText: 'Här passar sajter med tydliga tjänstesidor, lokal relevans och en uppbyggnad som Google lättare kan läsa.',
     showcaseEntries: [
       { kind: 'image', image: '/assets/header-Local-SEO-scaled.jpg', alt: 'Lokal SEO och Google-synlighet', label: 'SEO-grund', title: 'Struktur, metadata och lokal relevans som stöttar synlighet i Google.' },
@@ -212,7 +212,7 @@ export const services = [
       'Upplägg för case, före/efter och social proof-block',
       'Tydligare koppling mellan kundresultat och tjänster'
     ],
-    whyTitle: 'Besökaren jämför dig med andra innan de hör av sig.',
+    whyTitle: 'Kunder jämför innan de väljer.',
     whyText: 'Om konkurrenten visar recensioner, case och tydliga resultat medan din sida är tunnare, känns valet osäkrare även om du egentligen levererar bättre arbete. Social proof minskar den friktionen.',
     faq: [
       'Fungerar både för lokala tjänsteföretag och restauranger.',
@@ -220,7 +220,7 @@ export const services = [
       'Målet är äkta recensioner och tydlig presentation, inte fejkad hype.'
     ],
     relatedServices: ['google', 'webb'],
-    showcaseTitle: 'Case som ar bra att lyfta nar du vill visa kvalitet tydligare.',
+    showcaseTitle: 'Projekt med fokus på förtroende.',
     showcaseText: 'Projekt med starkare första intryck, tydligare presentation och bra ytor för reviews, före-efter eller kundbevis.',
     showcaseEntries: [
       { kind: 'image', image: '/assets/social-proof-examples.jpg', alt: 'Exempel på social proof och reviews', label: 'Social proof', title: 'Reviews, kundbevis och starkare förtroendesignaler nära viktiga CTA:er.' },
@@ -249,7 +249,7 @@ export const services = [
       'Format för kampanjer och tillfälliga erbjudanden',
       'Design som matchar restaurangens eller butikens identitet'
     ],
-    whyTitle: 'När menyn är rörig tar beställningen längre tid och känns svagare.',
+    whyTitle: 'En tydlig meny ökar försäljningen.',
     whyText: 'I snabb service gör tydlighet stor skillnad. Om kunden måste leta efter priser eller försöka tolka en spretig meny tappar du både tempo och intryck. En bättre board hjälper både försäljning och upplevelse.',
     faq: [
       'Passar för restaurang, kiosk, cafe och enklare butiksskärmar.',
@@ -257,7 +257,7 @@ export const services = [
       'Designas för att vara lätt att uppdatera med nya priser eller rätter.'
     ],
     relatedServices: ['webb', 'care'],
-    showcaseTitle: 'Exempel där menyboards och matdriven design tar mer plats.',
+    showcaseTitle: 'Exempel på digitala menyboards.',
     showcaseText: 'Här bör det synas projekt med skärmmaterial, menyupplägg och visuellt fokus på produkter, rätter och priser.',
     showcaseEntries: [
       { kind: 'image', image: '/assets/menu-nahrayn-mockup.webp', alt: 'AL Nahrayn menyboards i restaurangmiljö', label: 'Menyboard', title: 'AL Nahrayn i restaurangmiljö med tydlig layout för rätter och priser.' },
@@ -287,7 +287,7 @@ export const services = [
       'Justeringar utifrån nya tjänster, kampanjer eller öppettider',
       'Löpande förbättringar när nya idéer eller behov dyker upp'
     ],
-    whyTitle: 'Många hemsidor blir snabbt inaktuella efter launch.',
+    whyTitle: 'Hemsidan behöver hållas levande.',
     whyText: 'När ingen äger uppdateringarna blir kontaktuppgifter gamla, innehåll tappar relevans och små problem blir liggande. Med löpande hjälp blir sidan lättare att hålla i skick och fortsätta utveckla.',
     faq: [
       'Bra för företag som inte vill hantera tekniken själva.',
@@ -295,7 +295,7 @@ export const services = [
       'Du får en enklare väg för små ändringar när verksamheten förändras.'
     ],
     relatedServices: ['webb', 'google'],
-    showcaseTitle: 'Sajter som är bra kandidater för löpande förvaltning och uppdateringar.',
+    showcaseTitle: 'Sajter med löpande förvaltning.',
     showcaseText: 'Projekt som kan byggas vidare med nya tjanster, kampanjer, uppdaterade kontaktvagar och fler landningssidor over tid.',
     showcaseEntries: [
       { kind: 'image', image: '/assets/Hosting-och-lopande.jpeg', alt: 'Hosting och löpande förvaltning', label: 'Förvaltning', title: 'Drift, uppdateringar och mindre förbättringar efter launch.' },
@@ -349,7 +349,7 @@ export const detailedProcessStages: ProcessStage[] = [
     id: 'design',
     step: '02',
     badge: 'Fas 2 · Skräddarsydd Design & UX',
-    title: 'Ett varumärkesuttryck som sticker ut – inga mallar',
+    title: 'Ett varumärkesuttryck som sticker ut utan mallar',
     tagline: 'Vi skapar en unik visuell identitet skräddarsydd för din verksamhet, anpassad för mobil och desktop.',
     description: 'Från typografi och färger till mikrointeraktioner och bildmanér. Oavsett om det är rå koreansk streetfood-energi som Birria Seoul eller ordning och pålitlighet som Växjö Eltjänst får varje projekt sin egen själ.',
     clientRole: 'Testa och klicka i den interaktiva designprototypen och ge ärlig feedback i korta, enkla avstämningar.',
@@ -388,7 +388,7 @@ export const detailedProcessStages: ProcessStage[] = [
     step: '04',
     badge: 'Fas 4 · Launch, Google & Tillväxt',
     title: 'Driftsättning och synlighet där kunderna finns',
-    tagline: 'Sajten går live på din domän med SSL – och vi kopplar ihop Google och lokala skärmar.',
+    tagline: 'Sajten går live på din domän med SSL, och vi kopplar ihop Google och lokala skärmar.',
     description: 'Vi sköter domänkoppling, SSL-certifikat och driftsättning på snabbt globalt CDN. Därefter integrerar vi Google Search Console, optimerar din Google Företagsprofil för lokala sökningar och sätter upp digital signage om du har lokal.',
     clientRole: 'Du slutgodkänner sajten och registrerar domänen i ditt eget namn eller företag, med min guidning vid behov. Har du redan domän eller e-post på den berättar du det innan vi ändrar något.',
     raffiRole: 'Domänkonfiguration, SSL-certifikat, Google Search Console, sitemap-indexering, Google Företagsprofil och utbildning.',

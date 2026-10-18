@@ -130,7 +130,7 @@ export function ContactForm() {
             setSearchParams(params, { replace: true, preventScrollReset: true });
           }}>
             <optgroup label="Paket">
-              {pricingPlans.map(plan => <option key={plan.id} value={plan.name}>{plan.name} – {plan.price} kr {plan.period}, exkl. moms</option>)}
+              {pricingPlans.map(plan => <option key={plan.id} value={plan.name}>{plan.name} ({plan.price} kr {plan.period}, exkl. moms)</option>)}
             </optgroup>
             <optgroup label="Övriga tjänster">
               <option>Ny hemsida</option>
