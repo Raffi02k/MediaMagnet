@@ -189,7 +189,7 @@ export default function HomePage() {
         <div className="container">
           <div className="rabbit-section-heading">
             <span className="section-kicker">Så funkar det</span>
-            <h2>Tre enkla steg till din nya hemsida.</h2>
+            <h2>Tre steg till din nya hemsida.</h2>
           </div>
 
           <div className="three-steps">

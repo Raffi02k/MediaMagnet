@@ -262,12 +262,11 @@ main {
 
 .rabbit-section-heading h2 {
   font-size: clamp(2rem, 4vw, 3rem);
-  /* Sänker den enorma textstorleken */
-  line-height: 1.1;
+  line-height: 1.15;
   letter-spacing: -.03em;
   margin-top: 8px;
   margin-bottom: 32px;
-  /* Minskar utrymmet ner till de 3 korten */
+  text-wrap: balance;
 }
 
 .rabbit-section-heading p {
@@ -1376,7 +1375,8 @@ main {
 .step-card p {
   margin: 0;
   color: var(--muted);
-  line-height: 1.72
+  line-height: 1.6;
+  text-wrap: pretty;
 }
 
 /* Work marquee */
@@ -6272,11 +6272,15 @@ main {
   }
 
   .step-card {
-    min-height: 260px
+    min-height: auto;
+    padding: 24px 20px;
+    gap: 14px;
   }
 
   .step-card h3 {
-    margin-top: 50px
+    margin-top: 12px;
+    margin-bottom: 6px;
+    font-size: 1.35rem;
   }
 
   .work-showcase-heading {
@@ -6596,9 +6600,17 @@ main {
     font-size: .76rem
   }
 
-  .rabbit-section-heading h2,
+  .rabbit-section-heading h2 {
+    font-size: clamp(1.85rem, 7vw, 2.35rem);
+    text-wrap: balance;
+    line-height: 1.15;
+    margin-bottom: 24px;
+  }
+
   .narrow-hero h1 {
-    font-size: clamp(3.25rem, 15vw, 5rem)
+    font-size: clamp(2.2rem, 8.5vw, 2.85rem);
+    text-wrap: balance;
+    line-height: 1.12;
   }
 
   .rabbit-section-heading {
@@ -7003,9 +7015,16 @@ main {
     font-size: .56rem
   }
 
-  .rabbit-section-heading h2,
+  .rabbit-section-heading h2 {
+    font-size: 1.85rem;
+    text-wrap: balance;
+    line-height: 1.15;
+  }
+
   .narrow-hero h1 {
-    font-size: 3.15rem
+    font-size: 2.15rem;
+    text-wrap: balance;
+    line-height: 1.12;
   }
 
   .final-cta h2 {
