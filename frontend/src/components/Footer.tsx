@@ -82,10 +82,8 @@ export function Footer() {
         </div>
 
         <div className="container footer-orter-section">
-          <div className="footer-orter-header">
-            <span className="footer-orter-badge">ORTER</span>
-          </div>
           <div className="footer-orter-list">
+            <span className="footer-orter-badge">ORTER</span>
             {locations.map(loc => {
               const to = `/webbyra/${loc.slug}`;
               const isActive = location.pathname === to || location.pathname === `/marknadsforing/${loc.slug}`;

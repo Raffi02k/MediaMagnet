@@ -14,9 +14,9 @@ export default function LocationsIndexPage() {
       <div className="container">
         <header className="locations-index-hero">
           <span className="location-eyebrow">ORTER VI BYGGER I</span>
-          <h1>Webbyrå & hemsidor för företag i hela Sverige</h1>
+          <h1>Hemsidor i hela Sverige</h1>
           <p>
-            MediaMagnet hjälper lokala företag att bygga moderna, säljande hemsidor och dominera på Google. Välj din stad nedan för att se hur vi kan hjälpa ert företag att bli lättare att hitta, förstå och välja.
+            Välj din stad nedan för att se hur vi hjälper lokala företag att synas och växa.
           </p>
         </header>
 

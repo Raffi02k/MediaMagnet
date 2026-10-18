@@ -16,8 +16,8 @@ export default function ContactPage() {
         <div className="container page-hero-shell">
           <div className="page-hero-copy">
             <span className="section-kicker light">Starta projekt</span>
-            <h1>Berätta vad du vill förbättra.</h1>
-            <p>Du behöver inte veta exakt vilken teknik du behöver. Berätta om företaget, nuläget och vad du vill få ut av hemsidan.</p>
+            <h1>Berätta om ditt projekt.</h1>
+            <p>Hör av dig för ett förutsättningslöst samtal om vad du vill uppnå med hemsidan.</p>
             <div className="page-hero-points">
               <span>Direktkontakt med Raffi</span>
               <span>Från idé till lansering</span>

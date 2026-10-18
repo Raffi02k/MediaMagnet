@@ -18,8 +18,8 @@ export default function ServicesPage() {
       <section className="page-hero page-hero-dark services-page-hero">
         <div className="container narrow-hero">
           <span className="section-kicker light">Tjänster</span>
-          <h1>Din digitala närvaro ska göra mer än att bara existera.</h1>
-          <p>Jag hjälper företag bygga en tydligare väg från första intryck till kontakt, offert eller beställning.</p>
+          <h1>Hemsidor som ger fler kunder.</h1>
+          <p>Tydligare design och kortare väg till kontakt, offert och bokning.</p>
           <Link className="button button-white button-large" to="/contact">Boka ett gratis första samtal ↗</Link>
         </div>
       </section>

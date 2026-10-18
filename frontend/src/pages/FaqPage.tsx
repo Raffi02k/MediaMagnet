@@ -134,9 +134,9 @@ export default function FaqPage() {
             <span className="legal-pill-tag">ALLT DU BEHÖVER VETA</span>
           </div>
 
-          <h1 className="legal-h1">Det ni undrar innan ni hör av er</h1>
+          <h1 className="legal-h1">Vanliga frågor & svar</h1>
           <p className="legal-lead">
-            Här hittar du svar på de vanligaste frågorna om hur vi bygger hemsidor, vad det kostar, tidsplaner, Google-optimering och löpande support.
+            Snabba svar om priser, tidsplaner, teknik och hur vi samarbetar.
           </p>
         </header>
 

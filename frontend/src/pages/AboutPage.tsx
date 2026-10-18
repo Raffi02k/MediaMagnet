@@ -14,8 +14,8 @@ export default function AboutPage() {
         <div className="container page-hero-shell">
           <div className="page-hero-copy">
             <span className="section-kicker light">Om MediaMagnet</span>
-            <h1>Ditt företags personlighet. Min design och kod.</h1>
-            <p>Jag heter Raffi och driver MediaMagnet. Jag hjälper företag att bli tydligare på webben, med ett eget uttryck och kortare väg från första intryck till kontakt.</p>
+            <h1>Design & kod för ditt företag.</h1>
+            <p>Jag heter Raffi och hjälper företag att sticka ut på webben och få fler kunder.</p>
             <div className="page-hero-points">
               <span>Direktkontakt med mig</span>
               <span>Design och utveckling</span>

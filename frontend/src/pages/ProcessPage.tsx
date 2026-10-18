@@ -325,9 +325,9 @@ export default function ProcessPage() {
         <div className="container page-hero-shell">
           <div className="page-hero-copy">
             <span className="section-kicker light">Transparent Arbetssätt</span>
-            <h1>Från första tanke till blixtsnabb launch.</h1>
+            <h1>Från idé till lansering.</h1>
             <p>
-              Inga krångliga processer eller dolda överraskningar. Här ser du exakt vad vi grejar med under varje fas, vad du kan förvänta dig och hur din nya hemsida växer fram.
+              En transparent process i tydliga steg hela vägen till din nya sajt.
             </p>
             <div className="page-hero-points">
               <span>Ca 2–3 veckors turnaround</span>

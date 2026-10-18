@@ -15,8 +15,8 @@ export default function WorkPage() {
         <div className="container page-hero-shell">
           <div className="page-hero-copy">
             <span className="section-kicker light">Projekt</span>
-            <h1>Projekt som visar vad en starkare sajt kan göra.</h1>
-            <p>Riktiga kundcase med tydligare struktur, design och väg till kontakt.</p>
+            <h1>Utvalda kundprojekt.</h1>
+            <p>Riktiga sajter byggda med fokus på resultat och identitet.</p>
             <div className="page-hero-points">
               <span>Live kundprojekt</span>
               <span>Case och resultat</span>

@@ -122,9 +122,8 @@ export default function HomePage() {
       <section className="home-hero">
         <div className="container home-hero-grid">
           <div className="hero-copy">
-            <span className="kicker">Ingen mall. Varje hemsida är byggd kring ditt företags personlighet.</span>
             <h1>MediaMagnet</h1>
-            <p className="hero-statement">Professionella hemsidor byggda, utvecklade och anpassade för ditt företag.</p>
+            <p className="hero-statement">Professionella hemsidor anpassade för ditt företag.</p>
             <div className="hero-buttons">
               <Link className="button button-dark button-large" to="/contact">Starta projekt ↗</Link>
               <a className="button button-link" href="#how-it-works">Så funkar det ↓</a>
@@ -186,32 +185,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section identity-teaser-section">
-        <div className="container identity-teaser-shell">
-          <div className="identity-teaser-intro">
-            <span className="section-kicker light">Varje projekt, en unik personlighet</span>
-            <p>Inte mallar, varje hemsida är formad kring företagets egna identitet, bransch och berättelse.</p>
-          </div>
-          <div className="identity-teaser-grid">
-            {projects.map(project => (
-              <Link key={project.slug} to={`/work/${project.slug}`} className={`identity-teaser-card tone-accent-${project.tone}`}>
-                <span className="identity-teaser-kicker">{project.category} · {project.city}</span>
-                <strong className="identity-teaser-name">{project.name}</strong>
-                <ul className="identity-teaser-tags" aria-label={`Nyckelord för ${project.name}`}>
-                  {project.identity?.keywords.slice(0, 2).map(k => <li key={k}>{k}</li>)}
-                </ul>
-                <span className="identity-teaser-cta">Se caset ↗</span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section id="how-it-works" className="section section-white">
         <div className="container">
           <div className="rabbit-section-heading">
             <span className="section-kicker">Så funkar det</span>
-            <h2>Tre steg till en hemsida som jobbar hårdare för företaget.</h2>
+            <h2>Tre enkla steg till din nya hemsida.</h2>
           </div>
 
           <div className="three-steps">

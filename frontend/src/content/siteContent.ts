@@ -18,9 +18,9 @@ export const navigation = [
 ] as const;
 
 export const heroBenefits = [
-  'Byggt för att göra det lättare att bli vald',
-  'SEO- och Google-grund ingår i tänket',
-  'Mobilanpassat och enkelt att fortsätta utveckla'
+  'Byggt för att bli vald',
+  'Google- & SEO-grund ingår',
+  'Mobilanpassat & snabbt'
 ];
 
 export const trustedClients = [
@@ -73,18 +73,18 @@ export const googleReviews = [
 export const processSteps = [
   {
     number: '1',
-    title: 'Vi pratar om företaget',
-    text: 'Vi går igenom vad du säljer, vilka kunder du vill nå och vad den nya hemsidan faktiskt ska hjälpa dig att uppnå.'
+    title: 'Vi pratar om målet',
+    text: 'Ett kort samtal om ditt företag, dina kunder och vad hemsidan ska uppnå.'
   },
   {
     number: '2',
-    title: 'Jag bygger lösningen',
-    text: 'Jag tar fram struktur, design, texter och funktioner som passar varumärket och gör sidan tydlig på både mobil och desktop.'
+    title: 'Jag bygger sidan',
+    text: 'Design och kod anpassad för ditt varumärke och optimerad för mobil.'
   },
   {
     number: '3',
-    title: 'Vi lanserar och förbättrar',
-    text: 'När sidan är godkänd går den live. Därefter kan vi fortsätta med Google, reviews, SEO, innehåll och löpande förbättringar.'
+    title: 'Lansering & tillväxt',
+    text: 'Sidan går live och vi optimerar för Google så nya kunder hittar dig.'
   }
 ];
 
@@ -127,8 +127,8 @@ export const services = [
     heroImageAlt: 'Webbdesign och utveckling för företag',
     seoTitle: 'Webbdesign & utveckling',
     metaDescription: 'MediaMagnet bygger företagshemsidor med tydlig struktur, stark design och bättre väg till kontakt, offert och bokning.',
-    heroTitle: 'Webbdesign som gör företaget lättare att välja.',
-    heroText: 'Ny hemsida eller redesign med tydlig struktur, stark design och bättre väg till kontakt.',
+    heroTitle: 'Webbdesign som ger fler kunder.',
+    heroText: 'Moderna hemsidor med skarp design och korta kontaktvägar.',
     intro: 'Jag bygger nya hemsidor och redesigns med fokus på tydlighet, förtroende och konvertering. Sidan ska inte bara se bra ut. Den ska hjälpa kunden att förstå vad du gör och varför just ditt företag är rätt val.',
     outcomes: ['Tydligare tjänstesidor', 'Bättre mobilupplevelse', 'Färre steg till kontakt eller offert'],
     deliverables: [
@@ -165,8 +165,8 @@ export const services = [
     heroImageAlt: 'Google och lokal SEO för lokal synlighet',
     seoTitle: 'Google & lokal SEO',
     metaDescription: 'Hjälp med Google Företagsprofil, lokal SEO, metadata och struktur så ditt företag blir lättare att hitta i rätt sökningar.',
-    heroTitle: 'Lokal SEO som ger bättre synlighet i Google.',
-    heroText: 'Rätt struktur, metadata och sidor för att fler lokala sökningar ska kunna bli kunder.',
+    heroTitle: 'Syns högst upp på Google.',
+    heroText: 'Lokal SEO och struktur så att lokala kunder hittar dig.',
     intro: 'Jag hjälper dig lägga en starkare lokal SEO-grund så att hemsidan, Google Företagsprofilen och innehållet jobbar åt samma håll. Målet är inte bara trafik. Målet är relevant trafik från människor som faktiskt kan bli kunder.',
     outcomes: ['Bättre lokal synlighet', 'Tydligare sökordsstruktur', 'Starkare koppling mellan hemsida och Google'],
     deliverables: [
@@ -202,8 +202,8 @@ export const services = [
     heroImageAlt: 'Reviews och social proof för starkare förtroende',
     seoTitle: 'Reviews & social proof',
     metaDescription: 'Bygg starkare förtroende med Google-recensioner, projektcase och tydlig social proof på hemsidan.',
-    heroTitle: 'Reviews som bygger förtroende snabbare.',
-    heroText: 'Synliga recensioner, case och social proof som gör nya besökare tryggare att välja dig.',
+    heroTitle: 'Bygg förtroende med reviews.',
+    heroText: 'Recensioner och social proof som gör det enkelt att välja dig.',
     intro: 'Många företag gör bra jobb men visar det för svagt online. Jag hjälper dig skapa ett tydligare system för recensioner, case och förtroendesignaler så att nya besökare snabbare känner att du är ett säkert val.',
     outcomes: ['Starkare första intryck', 'Fler synliga bevis på kvalitet', 'Tydligare förtroende nära CTA:er'],
     deliverables: [
@@ -239,8 +239,8 @@ export const services = [
     heroImageAlt: 'Digitala menyboards för restaurang och kiosk',
     seoTitle: 'Digitala menyboards',
     metaDescription: 'Design av digitala menyboards för restaurang, kiosk och butik i 16:9-format med tydliga priser, kampanjer och produktbilder.',
-    heroTitle: 'Menyboards som gör bestallningen tydligare.',
-    heroText: 'Digitala skärmar för meny, priser och kampanjer i ett mer säljande format.',
+    heroTitle: 'Säljande digitala menyboards.',
+    heroText: 'Skärmmenyer för restaurang och butik med tydlig layout.',
     intro: 'Jag designar digitala menyboards som är lätta att läsa på håll och samtidigt lyfter produkter, rätter och kampanjer på ett mer genomtänkt sätt. Det ska kännas som en förlängning av varumärket, inte bara information på en TV.',
     outcomes: ['Tydligare meny och priser', 'Mer visuellt säljande presentation', 'Enhetligare känsla mellan lokal och varumärke'],
     deliverables: [
@@ -277,8 +277,8 @@ export const services = [
     heroImageAlt: 'Hosting och löpande hjälp för hemsidor',
     seoTitle: 'Hosting & löpande hjälp',
     metaDescription: 'Löpande hjälp med hosting, domän, SSL, mindre uppdateringar och förbättringar efter lansering.',
-    heroTitle: 'Löpande hjälp efter launch.',
-    heroText: 'Hosting, uppdateringar och små förbättringar så hemsidan fortsätter jobba för företaget.',
+    heroTitle: 'Hosting & löpande service.',
+    heroText: 'Drift, säkerhet och uppdateringar när du behöver det.',
     intro: 'Lansering är inte slutet. Det är starten på nästa fas. Jag kan hjälpa till med drift, uppdateringar och mindre förbättringar så att hemsidan hålls aktuell, säker och användbar när verksamheten utvecklas.',
     outcomes: ['Mindre teknisk stress', 'Snabbare småuppdateringar', 'En sajt som hålls levande över tid'],
     deliverables: [

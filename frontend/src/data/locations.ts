@@ -33,7 +33,7 @@ export interface LocationData {
   faqs: LocationFaqItem[];
 }
 
-export const locations: LocationData[] = [
+const rawLocations: LocationData[] = [
   {
     slug: 'stockholm',
     name: 'Stockholm',
@@ -1104,6 +1104,27 @@ export const locations: LocationData[] = [
   }
 ];
 
+// Orter sorterade med Trollhättan först, följt av geografisk närhet (närmast till längst bort)
+const proximityOrder = [
+  'trollhattan',
+  'goteborg',
+  'jonkoping',
+  'orebro',
+  'helsingborg',
+  'linkoping',
+  'norrkoping',
+  'malmo',
+  'vasteras',
+  'stockholm',
+  'uppsala',
+  'gavle'
+];
+
+export const locations: LocationData[] = [...rawLocations].sort(
+  (a, b) => proximityOrder.indexOf(a.slug) - proximityOrder.indexOf(b.slug)
+);
+
 export function getLocationBySlug(slug: string): LocationData | undefined {
   return locations.find(item => item.slug.toLowerCase() === slug.toLowerCase());
 }
+

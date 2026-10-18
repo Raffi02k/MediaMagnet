@@ -37,7 +37,7 @@ export default function PricingPage() {
           <div>
             <span className="section-kicker">Priser & paket</span>
             <h1>En bra hemsida.<br /><em>Ett tydligt pris.</em></h1>
-            <p>Från en professionell hemsida till en komplett lösning med backend och bokningar. Välj nivån som passar ditt företag. Personlig kontakt hela vägen.</p>
+            <p>Fasta priser utan dolda kostnader. Välj nivån som passar ditt företag.</p>
             <a className="button button-dark button-large" href="#paket">Se våra paket ↓</a>
             <span className="pricing-hero__note">Alla priser i SEK, exklusive moms.</span>
           </div>
